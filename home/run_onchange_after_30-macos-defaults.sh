@@ -27,6 +27,18 @@ defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 61 "
 <key>value</key><dict>
 <key>parameters</key><array><integer>32</integer><integer>49</integer><integer>786432</integer></array>
 <key>type</key><string>standard</string></dict></dict>"
+# Free up Cmd-Space for Alfred: turn off "Show Spotlight search" (64) and
+# "Show Finder search window" (65, Cmd-Opt-Space). Alfred's own hotkey is set in its app.
+defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 64 "
+<dict><key>enabled</key><false/>
+<key>value</key><dict>
+<key>parameters</key><array><integer>32</integer><integer>49</integer><integer>1048576</integer></array>
+<key>type</key><string>standard</string></dict></dict>"
+defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 65 "
+<dict><key>enabled</key><false/>
+<key>value</key><dict>
+<key>parameters</key><array><integer>32</integer><integer>49</integer><integer>1572864</integer></array>
+<key>type</key><string>standard</string></dict></dict>"
 /System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u 2>/dev/null || true
 
 echo "[macos_defaults] done"
