@@ -63,6 +63,7 @@ chezmoi init                  # re-run prompts (e.g. to flip work machine)
 - `home/dot_config/macforge/Brewfile` → applied to `~/.config/macforge/Brewfile`.
 - A `run_onchange` script re-runs `brew bundle` automatically whenever it changes.
 - Optional set: `brew bundle --file ~/.config/macforge/Brewfile.optional`.
+  It includes the packages the Mac mini needs (media, Postgres, Node).
 
 ## Shell configuration
 
