@@ -84,7 +84,7 @@ chezmoi diff                     # preview before applying
 chezmoi apply --exclude=scripts  # dotfiles only (skip brew/defaults)
 chezmoi doctor                   # health check
 chezmoi update                   # git pull + apply (sync from another machine)
-brew bundle --file ~/.config/macforge/Brewfile.optional   # optional tools
+brew bundle --file ~/.config/macforge/Brewfile.optional   # optional tools (run it on the Mac mini: media, Postgres, Node)
 ```
 
 Edit a managed file directly (it's a symlink into the repo) or via

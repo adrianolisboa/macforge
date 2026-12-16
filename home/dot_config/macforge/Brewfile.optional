@@ -11,3 +11,31 @@ brew "httpie"        # friendly HTTP client
 brew "yq"            # YAML processor (jq for YAML)
 brew "ctags"         # code tag indexing (~/.ctags)
 brew "gemini-cli"    # Google Gemini CLI
+
+# Tools the Mac mini uses. Kept here so other Macs do not install them on their own.
+# Media and documents
+brew "ffmpeg"
+brew "yt-dlp"
+brew "whisper.cpp"   # local speech to text
+brew "poppler"       # PDF tools (pdftotext, pdftoppm)
+brew "pillow"        # Python imaging
+brew "summarize"     # summaries of links and files
+
+# Languages and builds
+brew "node"
+brew "node@24"
+brew "python@3.11"   # the dreadveil CI runner links to it
+brew "uv"
+brew "pipx"
+brew "xcodegen"
+
+# Data and cloud
+brew "postgresql@16", link: true
+brew "pgvector"
+brew "awscli"
+
+# Shell
+brew "coreutils"
+brew "autojump"
+brew "selecta"
+brew "reattach-to-user-namespace"
