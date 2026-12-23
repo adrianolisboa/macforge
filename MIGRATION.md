@@ -76,6 +76,8 @@ What happens:
 | `run_once_after_40-iterm2` | Point iTerm2 at the tracked prefs folder |
 | `run_once_after_50-git-hooks` | Install gitleaks pre-push + docs-sync pre-commit |
 | `run_once_after_60-claude-code` | Install Claude Code via the native installer (if missing) |
+| `run_once_after_70-rust` | Install Rust through rustup and set stable as the default toolchain |
+| `run_onchange_after_75-mise` | `mise install` from `~/.config/mise/config.toml` (Erlang and Elixir; re-runs when it changes) |
 
 Useful:
 
