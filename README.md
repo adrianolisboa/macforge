@@ -40,6 +40,7 @@ home/
   dot_config/nvim, gh, atuin                      → ~/.config/{nvim,gh,atuin}
   dot_config/macforge/shell                       → ~/.config/macforge/shell (zsh loader)
   dot_config/macforge/{bin,iterm2,Brewfile*}      → ~/.config/macforge/* (scripts, iTerm2, packages)
+  dot_config/mise/config.toml                     → ~/.config/mise/config.toml (runtimes: Erlang, Elixir)
   dot_gitconfig-professional.tmpl                 work identity (rendered from prompt)
   run_once_* / run_onchange_*                     setup scripts
 scripts/install-git-hooks.sh                      gitleaks + docs-sync hooks

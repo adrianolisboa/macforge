@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -uo pipefail
+
+# Installs the runtimes in ~/.config/mise/config.toml (Erlang and Elixir, for the dreadveil server's
+# tests). Re-runs whenever that file changes. mise itself comes from the Brewfile.
+# mise config hash: {{ include "dot_config/mise/config.toml" | sha256sum }}
+
+MISE="$(command -v mise 2>/dev/null || true)"
+[ -n "$MISE" ] || { [ -x /opt/homebrew/bin/mise ] && MISE=/opt/homebrew/bin/mise; }
+[ -n "$MISE" ] || { echo "[mise] mise not found — skipping (it comes from the Brewfile)"; exit 0; }
+"$MISE" install --yes || echo "[mise] install failed — run 'mise install' by hand"
+"$MISE" ls --current
